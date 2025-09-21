@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>Icons/add.png</file>
+    <file>Icons/pixela logo.png</file>
+    <file>Icons/settings.png</file>
+    <file>Icons/about.png</file>
+    <file>Icons/help.png</file>
+    <file>Icons/approve.png</file>
+    <file>Icons/copyright.png</file>
+    <file>Icons/cross.png</file>
+    <file>Icons/graphs.png</file>
+    <file>Icons/graphs_menu.png</file>
+    <file>Icons/home.png</file>
+    <file>Icons/menu.png</file>
+    <file>Icons/update.png</file>
+    <file>Icons/update_graph.png</file>
+    <file>Icons/user.png</file>
+  </qresource>
+</RCC>
